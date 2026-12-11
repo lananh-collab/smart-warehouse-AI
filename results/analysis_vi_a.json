@@ -1,0 +1,251 @@
+{
+  "analysis": {
+    "map": "warehouse_a",
+    "seed": 0,
+    "success": true,
+    "status": "DELIVERED",
+    "steps": 16,
+    "total_reward": 11.7,
+    "pickup_step": 9,
+    "final_position": [
+      7,
+      6
+    ],
+    "stationary_steps": 1,
+    "stationary_rate": 0.0625,
+    "oscillations": 2,
+    "unique_positions": 14,
+    "most_visited_positions": [
+      [
+        [
+          0,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          5
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          6
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        1
+      ]
+    ],
+    "action_counts": {
+      "RIGHT": 8,
+      "DOWN": 8
+    },
+    "agent_path": "D:\\smart-warehouse-AI\\IMPROVED\\agent.py",
+    "slip": 0.2
+  },
+  "trajectory": [
+    {
+      "position": [
+        0,
+        0
+      ],
+      "carrying": false,
+      "action": null,
+      "reward": 0.0,
+      "total_reward": 0.0,
+      "success": false
+    },
+    {
+      "position": [
+        0,
+        0
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": -0.6,
+      "total_reward": -0.6,
+      "success": false
+    },
+    {
+      "position": [
+        0,
+        1
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.55,
+      "success": false
+    },
+    {
+      "position": [
+        0,
+        2
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.5,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        2
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -0.45,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        3
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.4,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        4
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.35,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        4
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -0.3,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.25,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 1.9,
+      "total_reward": 1.65,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        6
+      ],
+      "carrying": true,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": 1.7,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": 1.45,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        6
+      ],
+      "carrying": true,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": 1.5,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        6
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": 1.55,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        6
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": 1.6,
+      "success": false
+    },
+    {
+      "position": [
+        6,
+        6
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": 1.65,
+      "success": false
+    },
+    {
+      "position": [
+        7,
+        6
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 10.05,
+      "total_reward": 11.7,
+      "success": true
+    }
+  ]
+}

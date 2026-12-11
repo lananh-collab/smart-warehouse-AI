@@ -1,0 +1,72 @@
+{
+  "episodes": 6,
+  "maps": [
+    "warehouse_a",
+    "warehouse_b",
+    "warehouse_c"
+  ],
+  "slip_probability": 0.0,
+  "success_rate": 0.0,
+  "mean_reward": -57.867,
+  "mean_steps": 100,
+  "mean_steps_successful": null,
+  "results": [
+    {
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -60.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -60.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -60.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -60.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -53.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -53.6,
+      "trajectory": []
+    }
+  ],
+  "agent_label": "sample_2",
+  "agent_path": "D:\\smart-warehouse-AI\\agent.py",
+  "agent_sha256": "9d037449f53097acbf944d9c8b50f81b80a7f775784bfc408a7d346bcadaab68",
+  "mode": "smoke",
+  "seeds": [
+    0,
+    1
+  ],
+  "max_steps": 100
+}

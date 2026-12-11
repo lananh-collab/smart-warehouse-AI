@@ -1,0 +1,6 @@
+﻿slip,baseline,improved,baseline_success_rate,improved_success_rate,delta_success_rate,baseline_mean_reward,improved_mean_reward,delta_mean_reward,baseline_mean_steps,improved_mean_steps,delta_mean_steps,baseline_mean_steps_successful,improved_mean_steps_successful,delta_mean_steps_successful,delta_success_pp
+0.0,astar,value_iteration,1.0,1.0,0.0,12.55,12.55,0.0,14,14,0,14,14,0,0.0
+0.1,astar,value_iteration,1.0,1.0,0.0,11.937,12.003,0.066,15.97,16.13,0.16,15.97,16.13,0.16,0.0
+0.2,astar,value_iteration,1.0,1.0,0.0,11.19,11.317,0.127,18.27,18.33,0.06,18.27,18.33,0.06,0.0
+0.3,astar,value_iteration,1.0,1.0,0.0,9.65,9.723,0.073,24.5,23.1,-1.4,24.5,23.1,-1.4,0.0
+0.4,astar,value_iteration,1.0,1.0,0.0,7.703,7.95,0.247,30.47,29.17,-1.3,30.47,29.17,-1.3,0.0

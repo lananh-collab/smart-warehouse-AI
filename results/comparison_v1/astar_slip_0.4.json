@@ -1,0 +1,272 @@
+{
+  "episodes": 30,
+  "maps": [
+    "warehouse_a",
+    "warehouse_b",
+    "warehouse_c"
+  ],
+  "slip_probability": 0.4,
+  "success_rate": 1.0,
+  "mean_reward": 7.703,
+  "mean_steps": 30.47,
+  "mean_steps_successful": 30.47,
+  "results": [
+    {
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 49,
+      "total_reward": 5.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 38,
+      "total_reward": 7.5,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 42,
+      "total_reward": 4.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 50,
+      "total_reward": 5.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 19,
+      "total_reward": 9.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 29,
+      "total_reward": 9.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 31,
+      "total_reward": 6.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 29,
+      "total_reward": 8.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 28,
+      "total_reward": 8.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 31,
+      "total_reward": 6.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 44,
+      "total_reward": 2.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 50,
+      "total_reward": 3.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 26,
+      "total_reward": 11.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 29,
+      "total_reward": 8.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 27,
+      "total_reward": 8.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 38,
+      "total_reward": 6.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 29,
+      "total_reward": 5.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 6.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.15,
+      "trajectory": []
+    }
+  ],
+  "agent_label": "astar",
+  "agent_path": "D:\\smart-warehouse-AI\\BASELINE\\agent.py",
+  "agent_sha256": "3f315a0a69f37cab0cedcd6e56cac22b15b9395268e7d74c44921582b4a24556",
+  "mode": "comparison",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "max_steps": 100
+}

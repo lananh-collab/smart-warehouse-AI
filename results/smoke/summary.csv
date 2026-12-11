@@ -1,0 +1,5 @@
+﻿agent,slip,episodes,success_rate,mean_reward,mean_steps,mean_steps_successful
+sample_1,0.0,6,0.0,-57.867,100,
+sample_1,0.2,6,0.0,-48.558,100,
+sample_2,0.0,6,0.0,-57.867,100,
+sample_2,0.2,6,0.0,-48.558,100,

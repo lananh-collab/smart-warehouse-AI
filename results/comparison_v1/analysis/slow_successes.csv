@@ -1,0 +1,11 @@
+﻿agent,slip,map,seed,success,steps,total_reward
+astar,0.0,warehouse_b,0,True,15,12.6
+astar,0.1,warehouse_b,2,True,22,11.4
+astar,0.2,warehouse_b,5,True,24,11.2
+astar,0.3,warehouse_b,0,True,38,5.8
+astar,0.4,warehouse_a,6,True,50,5.3
+value_iteration,0.0,warehouse_b,0,True,15,12.6
+value_iteration,0.1,warehouse_b,2,True,22,11.4
+value_iteration,0.2,warehouse_b,5,True,24,11.2
+value_iteration,0.3,warehouse_a,0,True,35,8.3
+value_iteration,0.4,warehouse_b,6,True,50,4.6

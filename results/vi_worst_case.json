@@ -1,0 +1,627 @@
+{
+  "analysis": {
+    "map": "warehouse_b",
+    "seed": 6,
+    "success": true,
+    "status": "DELIVERED",
+    "steps": 50,
+    "total_reward": 4.6,
+    "pickup_step": 30,
+    "final_position": [
+      7,
+      4
+    ],
+    "stationary_steps": 9,
+    "stationary_rate": 0.18,
+    "oscillations": 12,
+    "unique_positions": 21,
+    "most_visited_positions": [
+      [
+        [
+          2,
+          5
+        ],
+        6
+      ],
+      [
+        [
+          5,
+          5
+        ],
+        6
+      ],
+      [
+        [
+          5,
+          4
+        ],
+        5
+      ],
+      [
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      [
+        [
+          2,
+          6
+        ],
+        4
+      ]
+    ],
+    "action_counts": {
+      "RIGHT": 17,
+      "DOWN": 22,
+      "UP": 4,
+      "LEFT": 7
+    },
+    "agent_path": "D:\\smart-warehouse-AI\\IMPROVED\\agent.py",
+    "slip": 0.4
+  },
+  "trajectory": [
+    {
+      "position": [
+        0,
+        0
+      ],
+      "carrying": false,
+      "action": null,
+      "reward": 0.0,
+      "total_reward": 0.0,
+      "success": false
+    },
+    {
+      "position": [
+        0,
+        0
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": -0.6,
+      "total_reward": -0.6,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        0
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.55,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        0
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -0.5,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        1
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.45,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.4,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": -0.6,
+      "total_reward": -1.0,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        2
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -0.95,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        3
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -0.9,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        4
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -0.85,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        3
+      ],
+      "carrying": false,
+      "action": "UP",
+      "reward": -0.25,
+      "total_reward": -1.1,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        4
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -1.05,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        4
+      ],
+      "carrying": false,
+      "action": "UP",
+      "reward": -0.6,
+      "total_reward": -1.65,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        3
+      ],
+      "carrying": false,
+      "action": "UP",
+      "reward": -0.25,
+      "total_reward": -1.9,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        4
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -1.85,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        4
+      ],
+      "carrying": false,
+      "action": "UP",
+      "reward": -0.25,
+      "total_reward": -2.1,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        4
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": -0.6,
+      "total_reward": -2.7,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -2.65,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        6
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -2.6,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -2.85,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        6
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -2.8,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -3.05,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        5
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": -0.25,
+      "total_reward": -3.3,
+      "success": false
+    },
+    {
+      "position": [
+        1,
+        5
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": -0.6,
+      "total_reward": -3.9,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -3.85,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        6
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -3.8,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -4.05,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        5
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": -0.6,
+      "total_reward": -4.65,
+      "success": false
+    },
+    {
+      "position": [
+        2,
+        6
+      ],
+      "carrying": false,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -4.6,
+      "success": false
+    },
+    {
+      "position": [
+        3,
+        6
+      ],
+      "carrying": false,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -4.55,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        6
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 1.9,
+      "total_reward": -2.65,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        7
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -2.9,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        6
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": 0.05,
+      "total_reward": -2.85,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -2.8,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -2.75,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        4
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": 0.05,
+      "total_reward": -2.7,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -2.95,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        4
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": 0.05,
+      "total_reward": -2.9,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        3
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -3.15,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        3
+      ],
+      "carrying": true,
+      "action": "RIGHT",
+      "reward": -0.6,
+      "total_reward": -3.75,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        4
+      ],
+      "carrying": true,
+      "action": "RIGHT",
+      "reward": 0.05,
+      "total_reward": -3.7,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -3.95,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": -0.6,
+      "total_reward": -4.55,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        5
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": -0.25,
+      "total_reward": -4.8,
+      "success": false
+    },
+    {
+      "position": [
+        4,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.6,
+      "total_reward": -5.4,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -5.35,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        4
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": 0.05,
+      "total_reward": -5.3,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        5
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": -0.25,
+      "total_reward": -5.55,
+      "success": false
+    },
+    {
+      "position": [
+        5,
+        4
+      ],
+      "carrying": true,
+      "action": "LEFT",
+      "reward": 0.05,
+      "total_reward": -5.5,
+      "success": false
+    },
+    {
+      "position": [
+        6,
+        4
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 0.05,
+      "total_reward": -5.45,
+      "success": false
+    },
+    {
+      "position": [
+        7,
+        4
+      ],
+      "carrying": true,
+      "action": "DOWN",
+      "reward": 10.05,
+      "total_reward": 4.6,
+      "success": true
+    }
+  ]
+}
